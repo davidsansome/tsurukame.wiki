@@ -1,5 +1,3 @@
-# Support
-
 ## Reporting a problem with Tsurukame
 
 Having problems with Tsurukame?  The fastest way to get help is via the [GitHub issues page](https://github.com/davidsansome/tsurukame/issues) - check if someone has posted a similar issue before, and if not, click the "New Issue" button to create one.

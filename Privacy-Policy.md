@@ -1,5 +1,3 @@
-# Privacy Policy
-
 ## What is Tsurukame?
 
 Tsurukame is an iOS app that communicates with the WaniKani API.
