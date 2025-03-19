@@ -6,6 +6,7 @@ All paths below are supported on both `https://tsurukame.app/<path>` and `tsuruk
 | ------------------------ | ----------------------------------------------- | --------------------------------------- | --------------------------- |
 | `/`                      | Open Tsurukame                                  | https://tsurukame.app                   | tsurukame:                  |
 | `/reviews`               | Open the reviews screen                         | https://tsurukame.app/reviews           | tsurukame:reviews           |
+| `/wrap-up`               | Wrap up the current review session              | https://tsurukame.app/wrap-up           | tsurukame:wrap-up           |
 | `/lessons`               | Open the lessons screen                         | https://tsurukame.app/lessons           | tsurukame:lessons           |
 | `/subject/<id>`          | Open the details for the item by its Subject ID | https://tsurukame.app/subject/42        | tsurukame:subject/42        |
 | `/radical/<japanese>`    | Open the details for the radical                | https://tsurukame.app/radical/人        | tsurukame:radical/人        |
